@@ -1,9 +1,50 @@
+# Python environments and caches
 .venv/
+venv/
+env/
+ENV/
 __pycache__/
+*.py[cod]
 .pytest_cache/
-test-results/
+
+# Generated test reports and browser artifacts
 report.html
 report-details/
+test-results/
+playwright-report/
+blob-report/
+**/screenshots/
+**/videos/
+**/traces/
+*.webm
+*.trace
+trace.zip
+**/trace.zip
+
+# Credentials and browser authentication state
+.env
+.env.*
+!.env.example
+credentials/
+secrets/
+service-account*.json
+**/.auth/
+storage-state*.json
+**/storage-state*.json
+
+# Temporary and operating-system files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# Packaging artifacts
 *.egg-info/
-*.py[cod]
 

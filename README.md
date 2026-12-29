@@ -1,5 +1,8 @@
 # Mtest Labs Google Arts & Culture automation
 
+Mtest Labs AI-assisted Python Playwright automation framework for Google Arts
+& Culture web and mobile browser testing.
+
 This project is the starting point for a reusable Python, Playwright, and
 pytest test framework. Tests live in `tests/`; reusable page interactions live
 in `src/mtest_gac/pages/`.
