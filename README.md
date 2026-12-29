@@ -122,4 +122,3 @@ assert not broken_links, "\n".join(
 
 The checker requests links sequentially to avoid sending a burst of traffic to
 the target site. Its timeout can be adjusted when constructing the checker.
-
