@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mtest-labs-gac-automation"
+version = "0.1.0"
+description = "Reusable Playwright and pytest automation for Google Arts & Culture"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "playwright>=1.50",
+    "pytest>=8.0",
+    "pytest-html>=4.1",
+    "pytest-playwright>=0.7",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = [
+    "-ra",
+    "--output=test-results",
+    "--screenshot",
+    "off",
+    "--html=report.html",
+    "--self-contained-html",
+]
+pythonpath = ["src"]
+markers = [
+    "p0: critical smoke test",
+    "p1: high-priority smoke test",
+]
+
